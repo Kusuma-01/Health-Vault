@@ -1,0 +1,16 @@
+Flask
+PyJWT
+gunicorn
+groq
+PyPDF2
+qrcode
+Pillow
+python-dotenv
+requests
+pytesseract
+pdf2image
+
+# ML Dependencies
+pandas
+scikit-learn
+joblib
